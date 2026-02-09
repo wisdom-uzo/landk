@@ -1,0 +1,92 @@
+{
+    "name": "LandK Hotel",
+    "tagline": "Luxury Redefined, Hospitality Perfected",
+    "description": "Experience unparalleled luxury and comfort at LandK Hotel, where every stay is a journey into elegance and exceptional service.",
+    "hero": {
+        "title": "Welcome to LandK Hotel",
+        "subtitle": "Where Luxury Meets Comfort",
+        "cta": "Book Your Stay"
+    },
+    "features": [
+        {
+            "icon": "🏊",
+            "title": "Luxury Pool",
+            "description": "Infinity pool with stunning city views"
+        },
+        {
+            "icon": "🍽️",
+            "title": "Fine Dining",
+            "description": "World-class cuisine by renowned chefs"
+        },
+        {
+            "icon": "💆",
+            "title": "Spa & Wellness",
+            "description": "Rejuvenate in our premium spa facilities"
+        },
+        {
+            "icon": "🏋️",
+            "title": "Fitness Center",
+            "description": "State-of-the-art gym equipment 24/7"
+        },
+        {
+            "icon": "🅿️",
+            "title": "Valet Parking",
+            "description": "Complimentary valet service for all guests"
+        },
+        {
+            "icon": "📶",
+            "title": "High-Speed WiFi",
+            "description": "Stay connected with premium internet"
+        }
+    ],
+    "rooms": [
+        {
+            "name": "Deluxe Suite",
+            "price": "$299",
+            "description": "Spacious suite with panoramic views and modern amenities",
+            "amenities": [
+                "King Bed",
+                "City View",
+                "Mini Bar",
+                "Jacuzzi"
+            ]
+        },
+        {
+            "name": "Executive Room",
+            "price": "$199",
+            "description": "Perfect blend of comfort and sophistication",
+            "amenities": [
+                "Queen Bed",
+                "Work Desk",
+                "Coffee Maker",
+                "Smart TV"
+            ]
+        },
+        {
+            "name": "Presidential Suite",
+            "price": "$599",
+            "description": "Ultimate luxury with exclusive services and premium furnishings",
+            "amenities": [
+                "Master Bedroom",
+                "Living Room",
+                "Private Terrace",
+                "Butler Service"
+            ]
+        }
+    ],
+    "stats": {
+        "rooms": "250+",
+        "guests": "50K+",
+        "rating": "4.9/5",
+        "experience": "25 Years"
+    },
+    "contact": {
+        "phone": "+1 (555) 123-4567",
+        "email": "info@landkhotel.com",
+        "address": "123 Luxury Avenue, Metropolitan City, MC 12345"
+    },
+    "admin": {
+        "username": "admin",
+        "password": "admin123"
+    }
+}

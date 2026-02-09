@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - LandK Hotel</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #f4e5b8 50%, #c9a227 100%);
+        }
+
+        .gold-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f4e5b8 50%, #c9a227 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .luxury-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #d4af37 0%, #c9a227 100%);
+            color: #000;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 0 auto;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .error-message {
+            background: rgba(220, 38, 38, 0.1);
+            border: 1px solid rgba(220, 38, 38, 0.3);
+            color: #fca5a5;
+            padding: 12px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body class="flex items-center justify-center min-h-screen">
+
+    <div class="w-full max-w-md px-6 fade-in">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-5xl font-light gold-text mb-4 tracking-wider">LandK</h1>
+            <div class="divider mb-6"></div>
+            <h2 class="text-2xl font-light text-white tracking-wide">Admin Portal</h2>
+        </div>
+
+        <!-- Login Card -->
+        <div class="luxury-card p-10 rounded-sm">
+            {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+            {% for category, message in messages %}
+            <div class="error-message">
+                {{ message }}
+            </div>
+            {% endfor %}
+            {% endif %}
+            {% endwith %}
+
+            <form method="POST" action="{{ url_for('admin_login') }}" class="space-y-6">
+                <div>
+                    <label for="username" class="block text-sm tracking-wider uppercase text-gray-400 mb-3">
+                        Username
+                    </label>
+                    <input type="text" id="username" name="username" required
+                        class="w-full px-4 py-3 bg-transparent border border-gray-700 text-white focus:outline-none focus:border-[#d4af37] transition duration-300 rounded-sm"
+                        placeholder="Enter your username">
+                </div>
+
+                <div>
+                    <label for="password" class="block text-sm tracking-wider uppercase text-gray-400 mb-3">
+                        Password
+                    </label>
+                    <input type="password" id="password" name="password" required
+                        class="w-full px-4 py-3 bg-transparent border border-gray-700 text-white focus:outline-none focus:border-[#d4af37] transition duration-300 rounded-sm"
+                        placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn-gold w-full py-4 rounded-sm text-sm tracking-wider uppercase">
+                    Sign In
+                </button>
+            </form>
+        </div>
+
+        <!-- Back to Home -->
+        <div class="text-center mt-8">
+            <a href="{{ url_for('home') }}"
+                class="text-gray-500 hover:text-[#d4af37] transition duration-300 text-sm tracking-wider uppercase">
+                ← Back to Home
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
